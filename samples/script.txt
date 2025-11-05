@@ -1,0 +1,144 @@
+Excellent. 🌌
+Here’s your **8-point PAD recording script**, crafted to perfectly populate the emotional cube — concise, vivid, and acoustically distinct.
+Each line is designed to highlight *natural emotional articulation*, prosody, breath pattern, and spectral tone differences that CosyVoice’s encoder will preserve.
+
+---
+
+## 🎙️ 8-POSITION RECORDING SCRIPT FOR PAD CUBE
+
+Each sentence is short (≈3–5 sec) and emotionally expressive.
+Record them in **mono**, **16 kHz**, **same mic distance**, no noise gate or compression.
+Speak *in Russian*, since your model and training set are RU-oriented.
+
+---
+
+### **1️⃣ Triumphant / Confident**
+
+**PAD:** V = +1, A = +1, D = +1
+**Tone:** Assertive, proud, energetic, chest-forward voice.
+**Line:**
+
+> «Вот так! Я же говорил, что у меня получится!»
+
+🎧 *Goal:* firm attack, slightly faster tempo, high amplitude.
+
+---
+
+### **2️⃣ Joyful / Playful**
+
+**PAD:** V = +1, A = +1, D = −1
+**Tone:** Friendly laughter, amused, spontaneous smile in the voice.
+**Line:**
+
+> «Ахаха, да ну, это же просто чудо какое-то!»
+
+🎧 *Goal:* bright vowels, melodic rise, natural laughter.
+
+---
+
+### **3️⃣ Calm Authority / Compassion**
+
+**PAD:** V = +1, A = −1, D = +1
+**Tone:** Grounded, steady, warm — like reassuring someone.
+**Line:**
+
+> «Тише, всё под контролем. Просто доверься мне.»
+
+🎧 *Goal:* slower tempo, low pitch, steady articulation.
+
+---
+
+### **4️⃣ Tender / Peaceful Contentment**
+
+**PAD:** V = +1, A = −1, D = −1
+**Tone:** Gentle, relaxed, smile audible but subdued.
+**Line:**
+
+> «Мне хорошо. Просто быть рядом — уже счастье.»
+
+🎧 *Goal:* soft consonants, almost whispering end.
+
+---
+
+### **5️⃣ Angry / Defiant**
+
+**PAD:** V = −1, A = +1, D = +1
+**Tone:** Forceful, clipped speech, tension in jaw.
+**Line:**
+
+> «Хватит! Не смей мне указывать, что делать!»
+
+🎧 *Goal:* short breaths, explosive plosives, controlled fury.
+
+---
+
+### **6️⃣ Fearful / Panicked**
+
+**PAD:** V = −1, A = +1, D = −1
+**Tone:** Breath quickened, high pitch, uncertain phrasing.
+**Line:**
+
+> «Постой… пожалуйста, не подходи ко мне!»
+
+🎧 *Goal:* trembling intonation, audible inhalation, quick tempo.
+
+---
+
+### **7️⃣ Grief / Resignation**
+
+**PAD:** V = −1, A = −1, D = +1
+**Tone:** Heavy, weary, emotionally drained.
+**Line:**
+
+> «Поздно… всё кончено, и это моя вина.»
+
+🎧 *Goal:* downward melodic contour, minimal articulation energy.
+
+---
+
+### **8️⃣ Sad / Submissive / Guilt**
+
+**PAD:** V = −1, A = −1, D = −1
+**Tone:** Soft, self-blaming, tiny voice.
+**Line:**
+
+> «Прости… я не хотел. Правда, не хотел.»
+
+🎧 *Goal:* low volume, slow speech, slight breath noise at ends.
+
+---
+
+## 🧠 Recording Tips
+
+1. **Environment:** same room, same mic distance, 15–20 cm.
+2. **Take 2–3 versions** of each to capture natural variation.
+3. **Avoid clipping**; target −3 dB peaks.
+4. **Save as:**
+
+   ```
+   samples/confident.wav
+   samples/playful.wav
+   samples/calm_authority.wav
+   samples/tender.wav
+   samples/angry.wav
+   samples/fear.wav
+   samples/grief.wav
+   samples/sad.wav
+   ```
+5. Convert to 16 kHz, mono:
+
+   ```bash
+   ffmpeg -y -i input.wav -ac 1 -ar 16000 -sample_fmt s16 output.wav
+   ```
+
+---
+
+## 🧭 Next step (the “surprising” one)
+
+Once you’ve recorded these 8, we can:
+
+* Embed them with `VoiceSamples`,
+* Plot their positions in **PAD or VADTE space**,
+* and then generate *transitions* — like emotional morphs, where your voice smoothly moves from sadness to anger or calm to joy.
+
+Would you like me to prepare the visualization + morphing script next (so you can **hear** the interpolation across your emotional cube)?
